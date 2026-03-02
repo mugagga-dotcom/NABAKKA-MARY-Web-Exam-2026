@@ -1,0 +1,110 @@
+* {
+    margin: 0;
+    padding: 0;                                         /* here we reset the spacing of the who document*/
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; 
+}
+
+/* Here i styled my work with hero section with CSS and also worked on my image*/
+.hero {
+    position: relative;
+    height:100vh;
+    background: url(pizza.png) no-repeat center center/cover;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    color: white;
+}
+
+/* Overlay this helps to increase on the visibility of the words since the background is bright and some words may not be visible */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+
+/* I designed the word i made my logo */
+.logo {
+    font-size: 120px;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.subtitle {
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+/* I designed the order Button to appear in the centre and appear as it is in the photo and all the properties to make it out looking */
+.order-btn {
+    background: red;
+    color:white;
+    border: none;
+    padding: 35px 50px;
+    font-size: 36px;
+    font-weight: bold;
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50% ,-50%);
+    z-index: 2;
+    cursor: pointer;
+}
+
+.order-btn:hover {
+    background: rgb(233, 7, 7);
+}
+
+/* Here i worked on my navigation links */
+.nav_links ul {
+    list-style: none;
+}
+
+.nav_links ul li {
+    margin: 15px 0;
+}
+
+.nav_links ul li a {
+    text-decoration: none;
+    color: white;
+    letter-spacing: 2px;
+    transition: 0.3s;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 24px;
+    display: flex;
+    gap: 10px;
+    padding-bottom:5px;
+    border-bottom: 1px solid white;
+}
+
+.nav_links ul li a:hover {
+    color: rgb(240, 7, 7);
+}
+/* Here i am designing the two additional sections */
+.about{
+    font-size: 50px;
+}
+
+.about h2 {
+    font-size: 90px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: red;
+}
+
+.locations {
+    font-size: 50px;
+}
+
+.locations h3 {
+     font-size: 90px;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    color: red;
+}
